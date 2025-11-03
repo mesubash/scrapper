@@ -1,0 +1,17 @@
+# Web Scraper Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies for Simple Scraper
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+openpyxl>=3.1.0
+
+# Additional dependencies for Selenium Scraper
+selenium>=4.15.0
+
+# Optional: For better HTML parsing
+lxml>=4.9.0
+soupsieve>=2.5
+
+# Optional: For handling different encodings
+chardet>=5.2.0

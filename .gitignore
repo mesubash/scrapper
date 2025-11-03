@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+env/
+venv/
+ENV/
+.venv
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Output Files - Excel/CSV data
+*.xlsx
+*.xls
+*.csv
+
+# Logs - Contains URLs and scraping info
+*.log
+scraper.log
+taan_scraper.log
+
+# Configuration files with sensitive data
+config.py
+secrets.py
+.env
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
